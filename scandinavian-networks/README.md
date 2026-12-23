@@ -2,7 +2,7 @@
 
 > **Investigation files:** [Trafficking](https://github.com/Kristina89-oss/Arms-trafficking-Turkiye-Europe/tree/main/trafficking/) · **Scandinavian networks** (you are here) · [Turkish groups](../turkish-groups/) · [Weapons](https://github.com/Kristina89-oss/Arms-trafficking-Turkiye-Europe/tree/main/weapons/)
 
-*Working document. Open sources, 20 August 2026.*
+*Working document. Open sources, 20 August 2026; statuses of key figures updated 23 December 2026.*
 
 🟢 official document or several independent sources · 🟡 single source, needs verification · 🔴 one party's claim, not an established fact
 
@@ -26,6 +26,12 @@ They are the **end buyers** in Northern Europe — and their leadership physical
 |---|---|---|---|---|---|
 | **Foxtrot** | Rawa Majid | Türkiye → reportedly Iraq/Iran | Sweden, Norway, Denmark, Türkiye, Serbia | 🇺🇸 OFAC 12.03.2025<br>🇬🇧 FCDO 14.04.2025 | wanted, Interpol red notice |
 | **Rumba** | Ismail Abdo | Türkiye | Sweden, Türkiye | none | arrested in Türkiye, July 2025 |
+
+---
+
+## Network analysis
+
+**[→ network-analysis/](network-analysis/)** — who leads Foxtrot, whether they are free, whether the network still exists, and the money changer nobody has identified. Data and code included. [На русском](network-analysis/README.ru.md)
 
 ---
 
@@ -84,8 +90,8 @@ They are the **end buyers** in Northern Europe — and their leadership physical
 | Name | Age | Role | Status | Source |
 |---|---|---|---|---|
 | **Vanja Mijic** | 39 | senior figure, responsible for large consignments **from the Balkans and Eastern Europe**; based in Belgrade | arrested 10.2023 in Belgrade, sentenced to **11 years** | 🟢 Swedish police via press |
-| **Ali Namdar** | 21 | organiser of violence commissions, Majid's inner circle | wanted, Europol Most Wanted since 04.2026 | 🟢 see profile below |
-| **Ali Shehab** | 21 | network leadership | arrested in Iraq 12.2025, "high value target" of Operation GRIMM | 🟢 SVT |
+| **Ali Namdar** | 21 | organiser of violence commissions, Majid's inner circle | arrested in Tangier, Morocco, 16.09.2026; Sweden seeks extradition; denies the offences | 🟢 see profile below |
+| **Ali Shehab** | 21 | network leadership | arrested in Iraq 12.2025, "high value target" of Operation GRIMM; life sentence in Iraq on drug charges (2026) | 🟢 SVT |
 
 ⚠️ **Do not confuse Shehab and Namdar.** Both are 21, both from Katrineholm, both senior Foxtrot figures. Parts of the Norwegian press conflated them in January 2026.
 
@@ -161,9 +167,9 @@ They are the **end buyers** in Northern Europe — and their leadership physical
 | Convictions for serious crime | **none** — possibly because of his age | Diamant Salihu, SVT |
 | Position | Rawa Majid's inner circle | Salihu |
 | Lawyer | Thomas Håkansson (declined to comment) | [NRK](https://www.nrk.no/norge/europas-mest-ettersokte-mann-siktet-for-fleire-valdsoppdrag-i-noreg-1.17907839) |
-| Location | per SVT sources — Morocco; Kripos says it has an idea but will not disclose | SVT, Kripos |
+| Location | arrested in Tangier, Morocco, 16.09.2026 | [SVT](https://www.svt.se/nyheter/utrikes/uppgifter-foxtrot-toppen-ali-namdar-gripen-i-marocko) |
 
-## Wanted status
+## Wanted status before the arrest
 🟢 Europol "Most Wanted" list — since April 2026
 🟢 Interpol red notice (confirmed by Kripos press officer Jonas Fabritius Christoffersen)
 🟢 Wanted by Swedish police as a member of an organised criminal group: several murder conspiracies, complicity in breaching the law on flammable and explosive goods
@@ -221,7 +227,7 @@ They are the **end buyers** in Northern Europe — and their leadership physical
 | **The Iran connection** | Based on leaked documents; not officially confirmed |
 | **Majid's current location** | Single source, March 2025 |
 
-⚠️ **Legal caution.** All living individuals named are accused or suspected, not convicted (except Mijic). Any publication of names must use "according to investigators" / "is accused of". Statements from wiretaps and accomplice testimony are prosecution material, not established facts.
+⚠️ **Legal caution.** Some of the people named have been convicted; others are accused or suspected, and an arrest or charge is not a conviction. Check the status column for each person. Any publication of names must use "according to investigators" / "is accused of". Statements from wiretaps and accomplice testimony are prosecution material, not established facts.
 
 ---
 

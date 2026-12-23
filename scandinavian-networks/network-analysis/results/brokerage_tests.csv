@@ -1,0 +1,49 @@
+id,label,role,two_paths,p,p_bh
+rawa_majid,Rawa Majid,coordinator,33,0.0008,0.0384
+tenezos,Mikael Tenezos,coordinator,4,0.0202,0.2762
+P24,P24,coordinator,6,0.0224,0.2762
+mohdhi,Mohamed Mohdhi,coordinator,7,0.0289,0.2762
+P20,P20,coordinator,2,0.0602,0.2762
+P26,P26,coordinator,1,0.0604,0.2762
+P28,P28,coordinator,1,0.0604,0.2762
+agent47,"""Agent 47"" (alias)",coordinator,1,0.0619,0.2762
+ghost,Jonael Araya,coordinator,1,0.0628,0.2762
+P01,P01,coordinator,2,0.0633,0.2762
+P27,P27,coordinator,2,0.0633,0.2762
+poya_shafie,Poya Shafie,representative,10,0.0988,0.3952
+P31,P31,itinerant,2,0.1241,0.4582
+P09,P09,coordinator,2,0.1411,0.4837
+ismail_abdo,Ismail Abdo,gatekeeper,3,0.1513,0.4841
+rawa_majid,Rawa Majid,representative,16,0.2183,0.5847
+P25,P25,representative,1,0.2565,0.5847
+P25,P25,gatekeeper,1,0.2565,0.5847
+P18,P18,itinerant,3,0.2706,0.5847
+P07,P07,itinerant,3,0.2713,0.5847
+P05,P05,itinerant,4,0.2753,0.5847
+poya_shafie,Poya Shafie,itinerant,6,0.2819,0.5847
+P24,P24,gatekeeper,3,0.2901,0.5847
+poya_shafie,Poya Shafie,coordinator,1,0.3798,0.5847
+P07,P07,gatekeeper,4,0.3849,0.5847
+P18,P18,representative,4,0.3868,0.5847
+mohdhi,Mohamed Mohdhi,gatekeeper,3,0.3869,0.5847
+P10,P10,representative,4,0.3881,0.5847
+mohdhi,Mohamed Mohdhi,representative,3,0.3886,0.5847
+P09,P09,representative,2,0.389,0.5847
+P09,P09,gatekeeper,2,0.389,0.5847
+ismail_abdo,Ismail Abdo,representative,1,0.4086,0.5847
+rawa_majid,Rawa Majid,gatekeeper,9,0.4086,0.5847
+ismail_abdo,Ismail Abdo,itinerant,1,0.4142,0.5847
+P10,P10,itinerant,2,0.4796,0.6212
+P18,P18,gatekeeper,3,0.5142,0.6212
+P07,P07,representative,3,0.5151,0.6212
+P10,P10,gatekeeper,3,0.5168,0.6212
+P05,P05,representative,4,0.5176,0.6212
+P05,P05,gatekeeper,4,0.5176,0.6212
+poya_shafie,Poya Shafie,gatekeeper,4,0.5544,0.6491
+P10,P10,liaison,7,0.663,0.7549
+P05,P05,liaison,8,0.6762,0.7549
+P18,P18,liaison,6,0.7196,0.7704
+P07,P07,liaison,6,0.7222,0.7704
+poya_shafie,Poya Shafie,liaison,10,0.7569,0.7898
+ismail_abdo,Ismail Abdo,liaison,1,0.8766,0.8953
+rawa_majid,Rawa Majid,liaison,4,0.9966,0.9966

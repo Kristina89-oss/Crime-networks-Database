@@ -1,0 +1,43 @@
+id,label,network,status,records_mentioning,degree,betweenness,constraint,two_paths,removal_effect,methods_in_top6
+rawa_majid,Rawa Majid,foxtrot,at_large,42,15,0.3222,0.116,62,0.1326,5
+poya_shafie,Poya Shafie,foxtrot,convicted,10,7,0.0554,0.372,31,0.0196,5
+mohdhi,Mohamed Mohdhi,foxtrot,arrested_or_charged,11,5,0.0668,0.327,13,0.0251,4
+P10,P10,vinta,unclear,3,5,0.0305,0.438,16,0.0134,4
+P05,P05,bro,unclear,4,5,0.0066,0.453,20,0.0051,3
+ismail_abdo,Ismail Abdo,rumba,arrested_or_charged,21,4,0.0598,0.41,6,0.0251,3
+P07,P07,vinta,dead,4,5,0.0184,0.476,16,0.0073,2
+P24,P24,zero,convicted,4,4,0.0866,0.485,9,0.0335,2
+P18,P18,bro,unclear,2,5,0.0184,0.534,16,0.0073,1
+agent47,"""Agent 47"" (alias)",foxtrot,unidentified,2,2,0.0305,0.52,1,0.0103,1
+tenezos,Mikael Tenezos,dalen,arrested_or_charged,4,3,0.0049,0.502,4,-0.0035,0
+P09,P09,dalen,convicted,5,3,0.0073,0.502,6,-0.0024,0
+ghost,Jonael Araya,foxtrot,convicted,9,2,0.0,0.688,1,0.0051,0
+P01,P01,zero,convicted,0,2,0.0,0.985,2,0.0016,0
+P20,P20,dalen,arrested_or_charged,3,2,0.0,0.827,2,-0.006,0
+P23,P23,foxtrot,convicted,2,2,0.0,1.125,0,-0.0076,0
+P25,P25,foxtrot,convicted,4,2,0.0,0.72,2,0.005,0
+P26,P26,foxtrot,convicted,2,2,0.0,1.125,1,-0.0076,0
+P27,P27,zero,convicted,0,2,0.0,0.985,2,0.0016,0
+P28,P28,foxtrot,convicted,2,2,0.0,1.125,1,-0.0076,0
+P31,P31,varby,convicted,3,2,0.0049,0.52,2,-0.0043,0
+ali_shehab,Ali Shehab,foxtrot,convicted,10,1,0.0,1.0,0,0.004,0
+dante_peykar,Dante Peykar,rumba,at_large,10,1,0.0,1.0,0,0.0009,0
+jenny,"""Jenny"" (alias)",foxtrot,unidentified,3,1,0.0,1.0,0,0.004,0
+P02,P02,bro,convicted,6,1,0.0,1.0,0,0.0019,0
+P03,P03,may_network,convicted,5,1,0.0,1.0,0,-0.0001,0
+P04,P04,bandidos,convicted,5,1,0.0,1.0,0,-0.0088,0
+P08,P08,bandidos,arrested_or_charged,2,1,0.0,1.0,0,-0.0088,0
+P11,P11,foxtrot,arrested_or_charged,3,1,0.0,1.0,0,0.004,0
+P12,P12,zero,convicted,2,1,0.0,1.0,0,0.001,0
+P13,P13,kalo,convicted,2,1,0.0,1.0,0,-0.0088,0
+P14,P14,dalen,arrested_or_charged,4,1,0.0,1.0,0,-0.0069,0
+P15,P15,dalen,arrested_or_charged,2,1,0.0,1.0,0,-0.0071,0
+P16,P16,foxtrot,arrested_or_charged,2,1,0.0,1.0,0,0.004,0
+P17,P17,foxtrot,convicted,5,1,0.0,1.0,0,0.004,0
+P19,P19,foxtrot,convicted,5,1,0.0,1.0,0,-0.0009,0
+P21,P21,kalo,convicted,2,1,0.0,1.0,0,-0.0088,0
+P22,P22,la_liga,dead,4,1,0.0,1.0,0,0.004,0
+P29,P29,original_gangsters,at_large,4,1,0.0,1.0,0,0.0009,0
+P30,P30,foxtrot,arrested_or_charged,3,1,0.0,1.0,0,0.004,0
+ali_namdar,Ali Namdar,foxtrot,arrested_or_charged,10,0,0.0,,0,-0.0101,0
+P06,P06,dalen,dead,3,0,0.0,,0,-0.0101,0

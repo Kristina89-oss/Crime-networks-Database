@@ -1,0 +1,333 @@
+{
+ "actors": 42,
+ "ties": 50,
+ "top6": {
+  "degree": [
+   "Rawa Majid",
+   "Poya Shafie",
+   "Mohamed Mohdhi",
+   "P05",
+   "P07",
+   "P10"
+  ],
+  "betweenness": [
+   "Rawa Majid",
+   "P24",
+   "Mohamed Mohdhi",
+   "Ismail Abdo",
+   "Poya Shafie",
+   "\"Agent 47\" (alias)"
+  ],
+  "structural_holes": [
+   "Rawa Majid",
+   "Mohamed Mohdhi",
+   "Poya Shafie",
+   "Ismail Abdo",
+   "P10",
+   "P05"
+  ],
+  "brokerage": [
+   "Rawa Majid",
+   "Poya Shafie",
+   "P05",
+   "P07",
+   "P10",
+   "P18"
+  ],
+  "removal_effect": [
+   "Rawa Majid",
+   "P24",
+   "Mohamed Mohdhi",
+   "Ismail Abdo",
+   "Poya Shafie",
+   "P10"
+  ]
+ },
+ "union": [
+  [
+   "Poya Shafie",
+   "convicted",
+   5
+  ],
+  [
+   "Rawa Majid",
+   "at_large",
+   5
+  ],
+  [
+   "P10",
+   "unclear",
+   4
+  ],
+  [
+   "Mohamed Mohdhi",
+   "arrested_or_charged",
+   4
+  ],
+  [
+   "P05",
+   "unclear",
+   3
+  ],
+  [
+   "Ismail Abdo",
+   "arrested_or_charged",
+   3
+  ],
+  [
+   "P07",
+   "dead",
+   2
+  ],
+  [
+   "P24",
+   "convicted",
+   2
+  ],
+  [
+   "P18",
+   "unclear",
+   1
+  ],
+  [
+   "\"Agent 47\" (alias)",
+   "unidentified",
+   1
+  ]
+ ],
+ "brokerage_significant_after_BH": [
+  [
+   "Rawa Majid",
+   "coordinator",
+   0.0008,
+   0.0384
+  ]
+ ],
+ "best_sets": {
+  "1": [
+   "Rawa Majid"
+  ],
+  "2": [
+   "Mohamed Mohdhi",
+   "Rawa Majid"
+  ],
+  "3": [
+   "P05",
+   "Poya Shafie",
+   "Rawa Majid"
+  ]
+ },
+ "status_counts": {
+  "unidentified": 2,
+  "arrested_or_charged": 11,
+  "convicted": 20,
+  "at_large": 3,
+  "unclear": 3,
+  "dead": 3
+ },
+ "foxtrot_layers_total_out": {
+  "recruiter": [
+   2,
+   1
+  ],
+  "instigator": [
+   8,
+   7
+  ],
+  "enabler": [
+   4,
+   3
+  ],
+  "perpetrator": [
+   3,
+   3
+  ]
+ },
+ "after_removals": {
+  "removed": 34,
+  "left": 8,
+  "ties_left": 5,
+  "left_people": [
+   [
+    "\"Agent 47\" (alias)",
+    "unidentified",
+    0
+   ],
+   [
+    "Dante Peykar",
+    "at_large",
+    0
+   ],
+   [
+    "\"Jenny\" (alias)",
+    "unidentified",
+    1
+   ],
+   [
+    "Rawa Majid",
+    "at_large",
+    2
+   ],
+   [
+    "P05",
+    "unclear",
+    2
+   ],
+   [
+    "P10",
+    "unclear",
+    2
+   ],
+   [
+    "P18",
+    "unclear",
+    3
+   ],
+   [
+    "P29",
+    "at_large",
+    0
+   ]
+  ]
+ },
+ "majid_contacts": {
+  "total": 15,
+  "out": 13,
+  "remaining": [
+   [
+    "P18",
+    "unclear",
+    1
+   ],
+   [
+    "\"Jenny\" (alias)",
+    "unidentified",
+    1
+   ]
+  ]
+ },
+ "fragmentation": {
+  "start": 0.799,
+  "all_out_removed": 0.744,
+  "only_majid_removed": 0.931,
+  "all_out_and_majid": 0.857
+ },
+ "then_now": {
+  "before": {
+   "people": 42,
+   "ties": 50,
+   "largest_group": 27,
+   "foxtrot_people": 17,
+   "foxtrot_internal_ties": 17,
+   "majid_ties": 15,
+   "majid_betweenness": 0.322,
+   "majid_two_paths": 62,
+   "all_two_paths": 213,
+   "majid_effective_size": 14.2
+  },
+  "after": {
+   "people": 8,
+   "ties": 5,
+   "largest_group": 5,
+   "foxtrot_people": 3,
+   "foxtrot_internal_ties": 1,
+   "majid_ties": 2,
+   "majid_betweenness": 0.143,
+   "majid_two_paths": 0,
+   "all_two_paths": 8,
+   "majid_effective_size": 2.0
+  },
+  "after_without_inferred_ties": {
+   "people": 8,
+   "ties": 3,
+   "largest_group": 3,
+   "foxtrot_people": 3,
+   "foxtrot_internal_ties": 0,
+   "majid_ties": 0,
+   "majid_betweenness": 0.0,
+   "majid_two_paths": 0,
+   "all_two_paths": 6,
+   "majid_effective_size": 0
+  }
+ },
+ "coverage_vs_degree": {
+  "rho": 0.111,
+  "p": 0.48,
+  "without_majid": 0.039,
+  "p_without": 0.81
+ },
+ "majid": {
+  "degree": 15,
+  "records": 42,
+  "next_degree": 7,
+  "inferred_ties": 4
+ },
+ "majid_strict_evidence": {
+  "police_press_court": {
+   "degree": 11,
+   "rank_degree": 1,
+   "rank_betweenness": 1
+  },
+  "court_only": {
+   "degree": 7,
+   "rank_degree": 1,
+   "rank_betweenness": 1
+  }
+ },
+ "jenny": {
+  "degree": 1,
+  "evidence": [
+   1
+  ],
+  "betweenness": 0.0,
+  "two_paths": 0,
+  "rank_betweenness": 14,
+  "removal_effect": 0.004,
+  "rank_removal": 13,
+  "records": 3
+ },
+ "financier_what_if": [
+  {
+   "other_networks_served": 0,
+   "median_rank_betweenness": 14.0,
+   "median_rank_removal_effect": 13.0,
+   "share_top3_removal": 0.0
+  },
+  {
+   "other_networks_served": 1,
+   "median_rank_betweenness": 10.0,
+   "median_rank_removal_effect": 10.0,
+   "share_top3_removal": 0.23
+  },
+  {
+   "other_networks_served": 2,
+   "median_rank_betweenness": 5.0,
+   "median_rank_removal_effect": 5.0,
+   "share_top3_removal": 0.407
+  },
+  {
+   "other_networks_served": 3,
+   "median_rank_betweenness": 2.0,
+   "median_rank_removal_effect": 2.0,
+   "share_top3_removal": 0.657
+  },
+  {
+   "other_networks_served": 4,
+   "median_rank_betweenness": 2.0,
+   "median_rank_removal_effect": 2.0,
+   "share_top3_removal": 0.893
+  },
+  {
+   "other_networks_served": 5,
+   "median_rank_betweenness": 2.0,
+   "median_rank_removal_effect": 2.0,
+   "share_top3_removal": 0.967
+  },
+  {
+   "other_networks_served": 6,
+   "median_rank_betweenness": 2.0,
+   "median_rank_removal_effect": 2.0,
+   "share_top3_removal": 0.987
+  }
+ ]
+}

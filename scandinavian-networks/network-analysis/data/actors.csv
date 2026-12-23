@@ -1,0 +1,43 @@
+id,label,network,layer,status_2026_12_23,records_mentioning
+agent47,"""Agent 47"" (alias)",foxtrot,recruiter,unidentified,2
+ali_namdar,Ali Namdar,foxtrot,instigator,arrested_or_charged,10
+ali_shehab,Ali Shehab,foxtrot,instigator,convicted,10
+dante_peykar,Dante Peykar,rumba,instigator,at_large,10
+ghost,Jonael Araya,foxtrot,instigator,convicted,9
+ismail_abdo,Ismail Abdo,rumba,instigator,arrested_or_charged,21
+jenny,"""Jenny"" (alias)",foxtrot,enabler,unidentified,3
+mohdhi,Mohamed Mohdhi,foxtrot,instigator,arrested_or_charged,11
+poya_shafie,Poya Shafie,foxtrot,instigator,convicted,10
+rawa_majid,Rawa Majid,foxtrot,instigator,at_large,42
+tenezos,Mikael Tenezos,dalen,instigator,arrested_or_charged,4
+P01,P01,zero,perpetrator,convicted,0
+P02,P02,bro,perpetrator,convicted,6
+P03,P03,may_network,instigator,convicted,5
+P04,P04,bandidos,enabler,convicted,5
+P05,P05,bro,not_established,unclear,4
+P06,P06,dalen,instigator,dead,3
+P07,P07,vinta,instigator,dead,4
+P08,P08,bandidos,instigator,arrested_or_charged,2
+P09,P09,dalen,instigator,convicted,5
+P10,P10,vinta,not_established,unclear,3
+P11,P11,foxtrot,enabler,arrested_or_charged,3
+P12,P12,zero,instigator,convicted,2
+P13,P13,kalo,perpetrator,convicted,2
+P14,P14,dalen,instigator,arrested_or_charged,4
+P15,P15,dalen,perpetrator,arrested_or_charged,2
+P16,P16,foxtrot,instigator,arrested_or_charged,2
+P17,P17,foxtrot,enabler,convicted,5
+P18,P18,bro,not_established,unclear,2
+P19,P19,foxtrot,perpetrator,convicted,5
+P20,P20,dalen,instigator,arrested_or_charged,3
+P21,P21,kalo,perpetrator,convicted,2
+P22,P22,la_liga,instigator,dead,4
+P23,P23,foxtrot,instigator,convicted,2
+P24,P24,zero,instigator,convicted,4
+P25,P25,foxtrot,perpetrator,convicted,4
+P26,P26,foxtrot,recruiter,convicted,2
+P27,P27,zero,perpetrator,convicted,0
+P28,P28,foxtrot,perpetrator,convicted,2
+P29,P29,original_gangsters,enabler,at_large,4
+P30,P30,foxtrot,enabler,arrested_or_charged,3
+P31,P31,varby,instigator,convicted,3

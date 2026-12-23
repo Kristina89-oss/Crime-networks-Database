@@ -10,7 +10,7 @@ This database was split out of [Arms-trafficking-Turkiye-Europe](https://github.
 
 | Folder | What is in it |
 |---|---|
-| **[scandinavian-networks/](scandinavian-networks/)** | Foxtrot and Rumba — Swedish/Norwegian criminal networks whose leadership operates from Türkiye. 1 chart, 9 datasets, plus a full chronological [Foxtrot dossier](scandinavian-networks/foxtrot-dossier.md) |
+| **[scandinavian-networks/](scandinavian-networks/)** | Foxtrot and Rumba — Swedish/Norwegian criminal networks whose leadership operates from Türkiye. 1 chart, 9 datasets, plus a full chronological [Foxtrot dossier](scandinavian-networks/foxtrot-dossier.md) and a [network analysis](scandinavian-networks/network-analysis/) (December 2026) |
 | **[turkish-groups/](turkish-groups/)** | Daltons, Baygaralar, Redkit — Turkish-origin groups active on the Balkan route (Türkiye, Greece). 1 chart, 6 datasets |
 
 Each folder contains a `README.md` (the analysis), `images/` (charts) and `data/` (raw CSV).
@@ -43,7 +43,7 @@ Every claim in these files carries one of three markers:
 | 🟡 | Single source, needs verification |
 | 🔴 | One party's claim (prosecution, defence, anonymous) — **not an established fact** |
 
-**Statements marked 🔴 must not be republished as fact.** All living individuals named are accused or suspected, not convicted, with one exception (Vanja Mijic). Any republication of names requires "according to investigators" or equivalent framing.
+**Statements marked 🔴 must not be republished as fact.** Some of the people named have been convicted; others are accused or suspected, and an arrest or charge is not a conviction. Any republication of names requires "according to investigators" or equivalent framing.
 
 ---
 

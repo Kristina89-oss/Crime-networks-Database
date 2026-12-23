@@ -1,0 +1,11 @@
+measure,before,after,after_without_inferred_ties
+people,42,8,8
+ties,50,5,3
+largest_group,27,5,3
+foxtrot_people,17,3,3
+foxtrot_internal_ties,17,1,0
+majid_ties,15,2,0
+majid_betweenness,0.322,0.143,0.0
+majid_two_paths,62,0,0
+all_two_paths,213,8,6
+majid_effective_size,14.2,2.0,0
