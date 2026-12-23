@@ -31,7 +31,7 @@ They are the **end buyers** in Northern Europe — and their leadership physical
 
 ## Network analysis
 
-**[→ network-analysis/](network-analysis/)** — who leads Foxtrot, whether they are free, whether the network still exists, and the money changer nobody has identified. Data and code included. [На русском](network-analysis/README.ru.md)
+**[→ network-analysis/](network-analysis/)** — who leads Foxtrot, whether they are free, whether the network still exists, and the money changer nobody has identified. Data and code included.
 
 ---
 

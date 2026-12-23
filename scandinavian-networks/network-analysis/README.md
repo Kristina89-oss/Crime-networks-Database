@@ -1,6 +1,6 @@
 # Foxtrot: who leads it, are they free, and does the network still exist?
 
-*Network analysis. Open sources, status as of 23 December 2026. [Русская версия](README.ru.md)*
+*Network analysis. Open sources, status as of 23 December 2026.*
 
 For several years Foxtrot was regarded as Sweden's leading criminal network. Over the past year and a half, almost everyone the sources describe as its top layer has been arrested. Police say the network is heavily weakened. I put the people and ties documented in open sources into one graph and checked what is left.
 

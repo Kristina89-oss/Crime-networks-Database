@@ -47,17 +47,6 @@ EN = dict(
     y="Median importance rank of 42", x="Other networks the money changer is assumed to serve",
     title2='"Jenny" ranks 13th on one inferred tie; serving more networks would change that', num="#{:.0f}",
     note2="Hypothesis: 300 random draws per point. Rank by how much the network fragments if removed.")
-RU = dict(
-    names={'"Jenny"': "«Jenny»", '"Agent 47"': "«Agent 47»", "Majid": "Маджид", "Shafie": "Шафи", "Mohdhi": "Мохдхи", "Abdo": "Абдо", "Namdar": "Намдар", "Shehab": "Шехаб",
-           "Peykar": "Пейкар", "Araya": "Арайя", "Tenezos": "Тенезос"},
-    then="Все, кто описан в источниках: {} человека, связей: {}", now="Не арестованы, не осуждены, живы: {} человек, связей: {}",
-    free="На свободе или не установлен", unk="Статус неизвестен", out="Арестован, осуждён или мёртв",
-    title="Большая часть известной сети времён Foxtrot выбыла, но её лидер на свободе",
-    note="Статус на 23 декабря 2026 года. Размер круга = число известных связей. Внизу: группы, у которых нет известной связи с основной.",
-    y="Место по важности из 42 (медиана)", x="Сколько ещё сетей, по предположению, обслуживает меняла",
-    title2="«Jenny» сейчас 13-й: известна одна его связь. С новыми сетями он выше", num="{:.0f}-е",
-    note2="Гипотеза: 300 случайных вариантов на точку. Место по тому, насколько сеть распадётся без человека.")
-
 
 def draw(L, suf):
     fig, ax = plt.subplots(1, 2, figsize=(15, 8.2), facecolor="white")
@@ -117,4 +106,3 @@ def draw(L, suf):
 
 
 draw(EN, "")
-draw(RU, "_ru")
